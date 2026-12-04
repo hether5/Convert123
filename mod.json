@@ -1,0 +1,8 @@
+{
+  "name": "novel-template",
+  "displayName": "Novel Template",
+  "author": "7bebebe7; Chrono Item Converter by namds666, Claude Code, and Codex",
+  "description": "A novel/story framework with a separate Chrono Item Converter block. Choose input and output items and set its operating speed.",
+  "version": "1.0.0",
+  "minGameVersion": "157.4"
+}
